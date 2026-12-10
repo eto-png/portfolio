@@ -316,6 +316,18 @@ ul {
 
 .footer {
   background-color: #000000;
+  position: relative;
+}
+
+.footer::before {
+  content: "";
+  width: 130px;
+  height: 100px;
+  position: absolute;
+  display: block;
+  background: url("/img/detalhe.svg") no-repeat center;
+  top: -50px;
+  left: 53px;
 }
 
 .footer-container {
