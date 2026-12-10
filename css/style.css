@@ -311,3 +311,46 @@ ul {
   top: -3px;
   left: -35px;
 }
+
+/* Estilos do footer */
+
+.footer {
+  background-color: #000000;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 120px 20px 60px 20px;
+  align-items: center;
+}
+
+.contato-msg {
+  color: #cccccc;
+  font-size: 1.5rem;
+}
+
+.contatos {
+  justify-self: center;
+}
+
+.contatos-lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.contatos-item img {
+  width: 24px;
+  height: 24px;
+}
+
+.contatos-item a {
+  text-decoration: none;
+  display: flex;
+  gap: 5px;
+  color: #cccccc;
+  padding: 10px 20px;
+}
